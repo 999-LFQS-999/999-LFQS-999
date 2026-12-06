@@ -15,7 +15,7 @@
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+Forensic+Audio+AI%2C+Computer+Vision+%2B+Deep+RL+Systems;Architecting+Polyglot+Microservices%2C+JGroups+P2P+%2B+REST%2FGraphQL;Crafting+Native+Android+Apps+(Compose+%2F+HID+%2F+CameraX)+%2B+Real-Time+IoT;USFX+Teaching+Assistant+%C2%B7+Explore+the+engineering+below+%E2%86%93" alt="Dynamic Engineering Tagline" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+Forensic+Audio+AI%2C+Computer+Vision+%2B+Deep+RL+Systems;Architecting+Polyglot+Microservices%2C+JGroups+P2P+%2B+REST%2FGraphQL;Crafting+Native+Android+Apps+(Compose+60FPS+%2F+Room+KSP+%2F+LAN+UDP+%2F+HID)+%2B+IoT;USFX+Teaching+Assistant+%C2%B7+Explore+the+engineering+below+%E2%86%93" alt="Dynamic Engineering Tagline" />
 
 <br />
 
@@ -31,7 +31,7 @@
         <li>🎓 <b>Formación Académica:</b> Estudiante de <b>Ingeniería en Ciencias de la Computación</b> en la <i>Universidad Mayor, Real y Pontificia de San Francisco Xavier de Chuquisaca (USFX)</i>, Sucre – Bolivia.</li>
         <li>🏫 <b>Docencia y Liderazgo Técnico:</b> <b>Auxiliar de Docencia</b> en la Facultad de Tecnología (USFX), guiando a estudiantes en fundamentos de programación, estructuras de datos, arquitectura y sistemas distribuidos.</li>
         <li>🤖 <b>Especialización en IA Aplicada:</b> Sistemas end-to-end de <b>Audio Forense</b> (DSP, GCC-PHAT, PyAnnote, Faster-Whisper, Ollama RAG), <b>Visión Computacional</b> (YOLO11-seg, SAM + CLIP, CBAM, RapidOCR), <b>Cuantización Ternaria 1.58-bit (BitNet)</b> y <b>Deep Reinforcement Learning</b> (PPO / Gymnasium).</li>
-        <li>🏗️ <b>Sistemas, Móvil & IoT:</b> Microservicios políglotas con Docker + Nginx API Gateway, clústeres P2P en Java JGroups, apps nativas en Android Kotlin (Jetpack Compose, Bluetooth HID nativo, CameraX) y hardware embebido con <b>ESP32 + Arduino Uno</b>.</li>
+        <li>🏗️ <b>Sistemas, Móvil & IoT:</b> Microservicios políglotas con Docker + Nginx API Gateway, clústeres P2P en Java JGroups, apps nativas en Android Kotlin (Jetpack Compose, Canvas 2D a 60 FPS con multijugador LAN UDP, apps 100% offline con Room KSP/Coil 3, Bluetooth HID nativo y CameraX) y hardware embebido con <b>ESP32 + Arduino Uno</b>.</li>
         <li>💻 <b>Ecosistema Multi-Hardware:</b> <b>Lenovo Legion 5</b> para entrenamiento GPU CUDA y compilación pesada, <b>Dell Inspiron</b> como estación full-stack diaria y <b>Linux</b> para contenedores, servidores y alta disponibilidad.</li>
       </ul>
     </td>
@@ -48,7 +48,7 @@
 | Entorno / Pilar | Configuración y Enfoque Técnico |
 | :--- | :--- |
 | 🔥 **Workstation GPU (`Lenovo Legion 5`)** | Entrenamiento PyTorch CUDA (`YOLO11-seg`, `ResiduoNet CBAM`, `PPO / Gymnasium`), procesamiento DSP multicanal y simulaciones RL masivas. |
-| ⚡ **Dev Laptop (`Dell Inspiron`)** | Desarrollo ágil Full-Stack (`Laravel 12`, `React + Vite`, `FastAPI`), Android Studio (Jetpack Compose / CameraX / HID) y diseño de prototipos. |
+| ⚡ **Dev Laptop (`Dell Inspiron`)** | Desarrollo ágil Full-Stack (`Laravel 12`, `React + Vite`, `FastAPI`), Android Studio (Compose Canvas 60 FPS / Room KSP / CameraX / HID) y diseño de prototipos. |
 | 🐧 **Infraestructura (`Linux / Docker`)** | Orquestación multi-contenedor (`PostgreSQL`, `MySQL`, `MongoDB`, `Nginx API Gateway`), observabilidad (`Prometheus + Grafana`) y hardening (`Fail2ban`, `BIND9`, `RAID 10`). |
 | 🛡️ **Estándar de Código y Seguridad** | Arquitectura limpia verificable (`SOLID + ArchUnit`), transacciones seguras (`DB::transaction`, SQLite WAL), cero secretos en repositorio (`.env.example`) y suites de pruebas reproducibles. |
 
@@ -77,7 +77,7 @@
   <img src="https://img.shields.io/badge/Computer%20Vision-YOLO11--seg%20%2B%20SAM%20%2B%20RapidOCR-10B981?style=for-the-badge" alt="Computer Vision" />
   <img src="https://img.shields.io/badge/Forensic%20AI-Whisper%20%2B%20PyAnnote%20%2B%20Ollama%20RAG-0284C7?style=for-the-badge" alt="Forensic Audio AI" />
   <img src="https://img.shields.io/badge/Distributed-JGroups%20P2P%20%7C%20GraphQL%20%7C%20SOAP-EC4899?style=for-the-badge" alt="Distributed Systems" />
-  <img src="https://img.shields.io/badge/Android%20%2B%20IoT-Compose%20%7C%20BLE%20HID%20%7C%20ESP32-F59E0B?style=for-the-badge" alt="Android and IoT" />
+  <img src="https://img.shields.io/badge/Android%20%2B%20IoT-Compose%2060FPS%20%7C%20Room%20KSP%20%7C%20BLE%20HID%20%7C%20ESP32-F59E0B?style=for-the-badge" alt="Android and IoT" />
   <img src="https://img.shields.io/badge/Networking-Cisco%20IOS%20IPv4%2FIPv6%20%2B%20EIGRP%2FOSPF-1BA0D7?style=for-the-badge" alt="Cisco Networking" />
 </p>
 
@@ -106,7 +106,7 @@ flowchart TD
     end
 
     subgraph Edge["ANDROID NATIVO, IOT + INFRAESTRUCTURA"]
-        E1["Android Kotlin: Jetpack Compose, Bluetooth HID, CameraX, Material 3"]
+        E1["Android Kotlin: Compose Canvas 60FPS, LAN UDP, Room KSP, BLE HID, CameraX"]
         E2["IoT Tiempo Real: ESP32 Non-Blocking millis + Arduino + WebSockets"]
         E3["Linux HA y Redes: Nginx HA, Prometheus/Grafana, RAID 10, Cisco IOS"]
         E1 -.-> E2 -.-> E3
